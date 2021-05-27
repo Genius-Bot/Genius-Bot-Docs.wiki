@@ -1,0 +1,1 @@
+The Genius-Bot RPG is a fully-featured visual RPG in Discord (WIP).
